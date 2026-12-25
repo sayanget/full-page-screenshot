@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; }
+body { margin: 0; font: 14px/1.5 system-ui, "Microsoft YaHei", sans-serif; background: light-dark(#eef0f3, #17181b); color: light-dark(#1f2328, #e6e6e6); }
+header { padding: 16px 24px 0; max-width: 1000px; margin: 0 auto; }
+h1 { font-size: 16px; margin: 0 0 2px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+#status { margin: 0; opacity: .7; }
+#status.error { opacity: 1; color: light-dark(#b42318, #ff8a80); }
+main { max-width: 1000px; margin: 0 auto; padding: 8px 24px 40px; }
+.bar { position: sticky; top: 0; display: flex; gap: 8px; align-items: center; padding: 10px 0; background: inherit; background-color: light-dark(#eef0f3, #17181b); }
+.bar span { margin-right: auto; opacity: .7; }
+button { font: inherit; padding: 6px 16px; border-radius: 6px; border: 1px solid light-dark(#c8ccd1, #44474d); background: light-dark(#fff, #25272b); color: inherit; cursor: pointer; }
+button.primary { background: #2563eb; border-color: #2563eb; color: #fff; }
+img { display: block; max-width: 100%; margin: 0 auto 24px; box-shadow: 0 2px 14px rgb(0 0 0 / .18); cursor: zoom-in; background: #fff; }
+img.full { max-width: none; cursor: zoom-out; }
