@@ -51,3 +51,7 @@ test/            端到端测试：cd test && npm install && npm test
 ```
 
 权限只用 `activeTab` 和 `scripting`：只有你点图标时，扩展才能看到当前这一个页面。
+
+## 许可证
+
+[MIT](LICENSE)
